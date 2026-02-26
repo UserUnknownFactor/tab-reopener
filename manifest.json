@@ -1,0 +1,33 @@
+{
+  "manifest_version": 2,
+  "name": "Tab Reopener",
+  "version": "1.0.0",
+  "description": "View, copy, paste, and reopen browser tabs easily.",
+  "permissions": [
+    "tabs",
+    "clipboardRead",
+    "clipboardWrite"
+  ],
+  "browser_action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Tab Reopener"
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tab-reopener@extension",
+      "strict_min_version": "68.0"
+    },
+    "gecko_android": {
+      "strict_min_version": "68.0"
+    }
+  }
+}
